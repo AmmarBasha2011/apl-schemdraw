@@ -1,20 +1,20 @@
 {
-  "name": "schemdraw",
-  "package": "schemdraw",
-  "version": "1.0.0",
-  "title": "مكتبة schemdraw — مكتبة schemdraw للغة APL للغة APL",
-  "description": "مكتبة schemdraw للغة APL. كلمات عربية للغة APL تلف حزمة schemdraw.",
-  "entry": "schemdraw_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "schemdraw"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "schemdraw"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-schemdraw"
+ "name": "schemdraw",
+ "package": "schemdraw",
+ "version": "1.0.0",
+ "title": "مكتبة schemdraw للغة APL",
+ "description": "مكتبة schemdraw للغة APL. كلمات عربية للغة APL تلف حزمة schemdraw.",
+ "entry": "schemdraw_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "schemdraw"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "schemdraw"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-schemdraw"
 }

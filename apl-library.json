@@ -3,7 +3,7 @@
  "package": "schemdraw",
  "version": "1.0.0",
  "title": "مكتبة schemdraw للغة APL",
- "description": "مكتبة schemdraw للغة APL. كلمات عربية للغة APL تلف حزمة schemdraw.",
+ "description": "رسم المخططات الكهربائية برمجيًا بأسماء عربية: العناصر والإخراج.",
  "entry": "schemdraw_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
